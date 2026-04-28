@@ -21,6 +21,13 @@ prompts                 # Prompt 模板
 docs                    # 学习笔记和架构说明
 ```
 
+## 学习分支
+
+学习分支按模块递进，当前先在 `codex/01-llm-basics` 学第一部分。
+
+完整分支规划见 [docs/branch-plan.md](/Users/dingshidong/GolandProjects/agentstudy/docs/branch-plan.md)。
+当前学习内容见 [docs/learning/01-llm-basics.md](/Users/dingshidong/GolandProjects/agentstudy/docs/learning/01-llm-basics.md)。
+
 ## 启动
 
 ```bash
