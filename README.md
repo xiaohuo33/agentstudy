@@ -27,6 +27,7 @@ docs                    # 学习笔记和架构说明
 
 完整分支规划见 [docs/branch-plan.md](/Users/dingshidong/GolandProjects/agentstudy/docs/branch-plan.md)。
 当前学习内容见 [docs/learning/01-llm-basics.md](/Users/dingshidong/GolandProjects/agentstudy/docs/learning/01-llm-basics.md)。
+第一阶段入口见 [docs/learning/01-start-here.md](/Users/dingshidong/GolandProjects/agentstudy/docs/learning/01-start-here.md)。
 
 ## 启动
 

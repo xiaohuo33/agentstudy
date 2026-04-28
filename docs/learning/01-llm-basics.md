@@ -1,5 +1,9 @@
 # 01 LLM 基础
 
+## 怎么开始
+
+先按 [01-start-here.md](/Users/dingshidong/GolandProjects/agentstudy/docs/learning/01-start-here.md) 的顺序学，再做 [01-exercises.md](/Users/dingshidong/GolandProjects/agentstudy/docs/learning/01-exercises.md) 里的练习。遇到概念卡住时查 [01-glossary.md](/Users/dingshidong/GolandProjects/agentstudy/docs/learning/01-glossary.md)。
+
 ## 学习目标
 
 这一部分先理解大模型作为后端依赖时的基本特性。目标不是训练模型，而是知道怎样把模型安全、稳定地接入后端系统。
